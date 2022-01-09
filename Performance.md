@@ -23,5 +23,7 @@
 |     Level Game 14      |     Case 14   |     **Move**   |  **Grade**   | 
 |     Level Game 15      |    Case 15  |     **Move**   |  **Grade**   | 
 
+ <p align="center">
+   <img width="800" height="500" src="https://user-images.githubusercontent.com/92322613/148675031-5e60b9c1-d763-4300-a9f7-84eca840489d.jpg">
+</p>
 
-![pokemon-pokemon-first-generation-wallpaper-preview](https://user-images.githubusercontent.com/92322613/148675031-5e60b9c1-d763-4300-a9f7-84eca840489d.jpg)
