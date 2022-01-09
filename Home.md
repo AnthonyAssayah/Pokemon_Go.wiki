@@ -2,4 +2,4 @@
 
 Here you can find more details on our task, specially information about classes and performances !!!
 
-<img src="https://user-images.githubusercontent.com/92322613/148674388-c21079d8-4fc5-4a6a-8674-a2a89774e94e.jpg" width="1000" height="600" />
+<img src="https://user-images.githubusercontent.com/92322613/148674388-c21079d8-4fc5-4a6a-8674-a2a89774e94e.jpg" width="1000" height="550" />
