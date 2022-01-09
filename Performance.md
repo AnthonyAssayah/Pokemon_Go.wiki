@@ -1,4 +1,4 @@
-# Performance table
+# Performance table ![blob-pkmn-pikachu](https://user-images.githubusercontent.com/92322613/148676226-d31332f7-6775-4d33-8c70-106c78c017a5.png)
 
 <br />
 
